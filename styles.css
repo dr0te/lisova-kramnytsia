@@ -87,15 +87,9 @@ button {
 
 /* ===== Заголовок сторінки ===== */
 .page-title {
-  margin: 28px 0 4px;
+  margin: 28px 0 24px;
   font-size: 24px;
   font-weight: 600;
-}
-
-.page-subtitle {
-  margin: 0 0 24px;
-  color: var(--muted);
-  font-size: 13.5px;
 }
 
 /* ===== Сітка ===== */
@@ -142,18 +136,12 @@ button {
 .product-card__media {
   display: grid;
   place-items: center;
-  height: 110px;
+  height: 120px;
   background: #eeeeec;
-  font-size: 38px;
+  color: #999999;
+  font-size: 13px;
   user-select: none;
 }
-
-.media--clay { background: #f0e7e0; }
-.media--forest { background: #e8ede8; }
-.media--paper { background: #efebe3; }
-.media--sand { background: #f2e9dc; }
-.media--honey { background: #f5ebd8; }
-.media--sage { background: #e9ece3; }
 
 .product-card__body {
   display: flex;
@@ -255,12 +243,6 @@ button {
   font-size: 12.5px;
 }
 
-.cart__empty-icon {
-  margin-bottom: 6px;
-  font-size: 26px;
-  opacity: 0.6;
-}
-
 .cart__empty p {
   margin: 0 0 2px;
   color: var(--ink);
@@ -291,7 +273,9 @@ button {
   place-items: center;
   border-radius: 6px;
   background: #f2f2f0;
-  font-size: 20px;
+  color: #888888;
+  font-size: 14px;
+  font-weight: 600;
 }
 
 .cart-item__name {

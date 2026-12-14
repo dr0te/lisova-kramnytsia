@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Лісова крамниця — прототип магазину</title>
+  <title>Магазин</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
   <header class="header">
     <div class="container header__inner">
-      <a class="logo" href="#">Лісова крамниця</a>
+      <a class="logo" href="#">Магазин</a>
       <a class="cart-link" href="#cart">
         Кошик
         <span class="cart-link__badge" data-cart-badge hidden>0</span>
@@ -19,26 +19,22 @@
   </header>
 
   <main class="container">
-    <h1 class="page-title">Прототип інтернет-магазину</h1>
-    <p class="page-subtitle">Обери кількість товару — він одразу з’явиться в кошику.</p>
+    <h1 class="page-title">Інтернет-магазин</h1>
 
     <div class="shop">
 
-      <!-- КОЛОНКА: КАРТОЧКИ ТОВАРІВ -->
-      <section class="products" aria-labelledby="products-title">
-        <h2 class="column-title" id="products-title">Карточки товарів</h2>
+      <section class="products">
+        <h2 class="column-title">Карточки товарів</h2>
 
         <div class="product-grid">
 
-          <!-- Карточка 1: окремий код лічильника -->
-          <article class="product-card" data-id="cup" data-name="Чашка «Ранок»" data-price="420">
-            <div class="product-card__media media--clay">☕</div>
+          <article class="product-card" data-id="cup" data-name="Чашка" data-price="420">
+            <div class="product-card__media">Фото</div>
             <div class="product-card__body">
-              <h3>Чашка «Ранок»</h3>
-              <p class="product-card__desc">Кераміка, ручний розпис</p>
+              <h3>Чашка</h3>
               <div class="product-card__footer">
                 <span class="price">420 ₴</span>
-                <div class="counter" role="group" aria-label="Кількість товару «Чашка Ранок»">
+                <div class="counter" role="group" aria-label="Кількість товару «Чашка»">
                   <button class="counter__btn counter__btn--minus" type="button" aria-label="Зменшити кількість">−</button>
                   <span class="counter__value" aria-live="polite">0</span>
                   <button class="counter__btn counter__btn--plus" type="button" aria-label="Збільшити кількість">+</button>
@@ -47,14 +43,13 @@
             </div>
           </article>
 
-          <article class="product-card" data-id="candle" data-name="Свічка «Сосновий бір»" data-price="340">
-            <div class="product-card__media media--forest">🕯️</div>
+          <article class="product-card" data-id="candle" data-name="Свічка" data-price="340">
+            <div class="product-card__media">Фото</div>
             <div class="product-card__body">
-              <h3>Свічка «Сосновий бір»</h3>
-              <p class="product-card__desc">Соєвий віск, 40 годин</p>
+              <h3>Свічка</h3>
               <div class="product-card__footer">
                 <span class="price">340 ₴</span>
-                <div class="counter" role="group" aria-label="Кількість товару «Свічка Сосновий бір»">
+                <div class="counter" role="group" aria-label="Кількість товару «Свічка»">
                   <button class="counter__btn counter__btn--minus" type="button" aria-label="Зменшити кількість">−</button>
                   <span class="counter__value" aria-live="polite">0</span>
                   <button class="counter__btn counter__btn--plus" type="button" aria-label="Збільшити кількість">+</button>
@@ -63,14 +58,13 @@
             </div>
           </article>
 
-          <article class="product-card" data-id="notebook" data-name="Блокнот «Нотатки»" data-price="260">
-            <div class="product-card__media media--paper">📓</div>
+          <article class="product-card" data-id="notebook" data-name="Блокнот" data-price="260">
+            <div class="product-card__media">Фото</div>
             <div class="product-card__body">
-              <h3>Блокнот «Нотатки»</h3>
-              <p class="product-card__desc">Лляна обкладинка, 120 стор.</p>
+              <h3>Блокнот</h3>
               <div class="product-card__footer">
                 <span class="price">260 ₴</span>
-                <div class="counter" role="group" aria-label="Кількість товару «Блокнот Нотатки»">
+                <div class="counter" role="group" aria-label="Кількість товару «Блокнот»">
                   <button class="counter__btn counter__btn--minus" type="button" aria-label="Зменшити кількість">−</button>
                   <span class="counter__value" aria-live="polite">0</span>
                   <button class="counter__btn counter__btn--plus" type="button" aria-label="Збільшити кількість">+</button>
@@ -79,14 +73,13 @@
             </div>
           </article>
 
-          <article class="product-card" data-id="tote" data-name="Шопер «Листя»" data-price="390">
-            <div class="product-card__media media--sand">👜</div>
+          <article class="product-card" data-id="tote" data-name="Шопер" data-price="390">
+            <div class="product-card__media">Фото</div>
             <div class="product-card__body">
-              <h3>Шопер «Листя»</h3>
-              <p class="product-card__desc">Щільне полотно, принт вручну</p>
+              <h3>Шопер</h3>
               <div class="product-card__footer">
                 <span class="price">390 ₴</span>
-                <div class="counter" role="group" aria-label="Кількість товару «Шопер Листя»">
+                <div class="counter" role="group" aria-label="Кількість товару «Шопер»">
                   <button class="counter__btn counter__btn--minus" type="button" aria-label="Зменшити кількість">−</button>
                   <span class="counter__value" aria-live="polite">0</span>
                   <button class="counter__btn counter__btn--plus" type="button" aria-label="Збільшити кількість">+</button>
@@ -95,14 +88,13 @@
             </div>
           </article>
 
-          <article class="product-card" data-id="honey" data-name="Мед «Лісовий»" data-price="180">
-            <div class="product-card__media media--honey">🍯</div>
+          <article class="product-card" data-id="honey" data-name="Мед" data-price="180">
+            <div class="product-card__media">Фото</div>
             <div class="product-card__body">
-              <h3>Мед «Лісовий»</h3>
-              <p class="product-card__desc">250 г, пасіка на Поліссі</p>
+              <h3>Мед</h3>
               <div class="product-card__footer">
                 <span class="price">180 ₴</span>
-                <div class="counter" role="group" aria-label="Кількість товару «Мед Лісовий»">
+                <div class="counter" role="group" aria-label="Кількість товару «Мед»">
                   <button class="counter__btn counter__btn--minus" type="button" aria-label="Зменшити кількість">−</button>
                   <span class="counter__value" aria-live="polite">0</span>
                   <button class="counter__btn counter__btn--plus" type="button" aria-label="Збільшити кількість">+</button>
@@ -111,14 +103,13 @@
             </div>
           </article>
 
-          <article class="product-card" data-id="vase" data-name="Ваза «Хвиля»" data-price="540">
-            <div class="product-card__media media--sage">🏺</div>
+          <article class="product-card" data-id="vase" data-name="Ваза" data-price="540">
+            <div class="product-card__media">Фото</div>
             <div class="product-card__body">
-              <h3>Ваза «Хвиля»</h3>
-              <p class="product-card__desc">Кераміка, ручна робота</p>
+              <h3>Ваза</h3>
               <div class="product-card__footer">
                 <span class="price">540 ₴</span>
-                <div class="counter" role="group" aria-label="Кількість товару «Ваза Хвиля»">
+                <div class="counter" role="group" aria-label="Кількість товару «Ваза»">
                   <button class="counter__btn counter__btn--minus" type="button" aria-label="Зменшити кількість">−</button>
                   <span class="counter__value" aria-live="polite">0</span>
                   <button class="counter__btn counter__btn--plus" type="button" aria-label="Збільшити кількість">+</button>
@@ -130,17 +121,15 @@
         </div>
       </section>
 
-      <!-- КОЛОНКА: КОШИК -->
-      <aside class="cart" id="cart" aria-labelledby="cart-title">
+      <aside class="cart" id="cart">
         <div class="cart__head">
-          <h2 class="column-title" id="cart-title">Кошик</h2>
+          <h2 class="column-title">Кошик</h2>
           <span class="cart__count" data-cart-count>0</span>
         </div>
 
         <div class="cart__empty" data-cart-empty>
-          <div class="cart__empty-icon">🛒</div>
-          <p>Кошик поки порожній</p>
-          <span>Натисни «+» на картці товару</span>
+          <p>Кошик порожній</p>
+          <span>Додайте товар кнопкою «+»</span>
         </div>
 
         <ul class="cart__list" data-cart-list></ul>
@@ -159,7 +148,7 @@
   </main>
 
   <footer class="footer">
-    <div class="container">Прототип магазину · Лічильники та кошик на JavaScript</div>
+    <div class="container">© 2026 Магазин</div>
   </footer>
 
   <div class="toast" data-toast role="status" aria-live="polite"></div>
