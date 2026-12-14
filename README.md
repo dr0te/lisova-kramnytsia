@@ -2,6 +2,9 @@
 
 Невеликий навчальний прототип магазину: картки товарів із власними лічильниками та робочий кошик.
 
+**Демо:** https://dr0te.github.io/lisova-kramnytsia/
+**Репозиторій:** https://github.com/dr0te/lisova-kramnytsia
+
 ## Що працює
 
 - **Лічильники товарів** — кнопки «+» і «−» на кожній картці.
@@ -49,19 +52,20 @@ python -m http.server 8000
 
 ## Публікація на GitHub Pages
 
-1. Створіть новий репозиторій на [github.com](https://github.com) (без README).
-2. У папці проєкту виконайте:
+Сайт уже опублікований:
+
+```
+https://dr0te.github.io/lisova-kramnytsia/
+```
+
+Щоб оновити сайт після змін у коді, достатньо закомітити їх і надіслати в репозиторій:
 
 ```bash
-git remote add origin https://github.com/ВАШ_ЛОГІН/НАЗВА_РЕПОЗИТОРІЮ.git
-git branch -M main
-git push -u origin main
+git add .
+git commit -m "Опис змін"
+git push
 ```
 
-3. У репозиторії відкрийте **Settings → Pages**.
-4. У розділі **Build and deployment** виберіть **Deploy from a branch**, гілку `main` і папку `/ (root)`.
-5. Натисніть **Save**. Через 1–2 хвилини сайт буде доступний за адресою:
+GitHub Pages автоматично перезібере сайт за 1–2 хвилини.
 
-```
-https://ВАШ_ЛОГІН.github.io/НАЗВА_РЕПОЗИТОРІЮ/
-```
+Налаштування знаходяться в репозиторії: **Settings → Pages → Deploy from a branch → `main` / `/ (root)`**.
